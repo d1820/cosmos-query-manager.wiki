@@ -1,7 +1,7 @@
 # Release Notes
 
 ### Bugs
-- Bug Fix: 
+- Bug Fix: Fixed issue parsing keywords when the keyword was part of a property.
 
 ### Improvements
 
